@@ -4,7 +4,7 @@
 ## Hayden
 ### Semi
 ### Keen
-### Jack
+### Jack : ㄴㅁㄻㄴ
 
 ---
 
